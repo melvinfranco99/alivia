@@ -2,7 +2,7 @@ export function money(amount, currency = 'EUR') {
   const n = Number(amount || 0)
   try {
     return new Intl.NumberFormat('es-ES', {
-      style: 'currency', currency, minimumFractionDigits: 2, maximumFractionDigits: 2,
+      style: 'currency', currency, minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: 'always',
     }).format(n)
   } catch {
     return `${n.toFixed(2)} ${currency}`

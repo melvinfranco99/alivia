@@ -225,7 +225,7 @@ textarea.input { height: auto; min-height: 120px; padding: 12px 14px; resize: ve
 .kv dd { margin: 0; font-weight: 600; }
 .prose { white-space: pre-wrap; color: var(--ink-2); }
 .locked { position: relative; border-radius: 18px; overflow: hidden; border: 1px solid var(--line-2); }
-.locked .blur { filter: blur(7px); opacity: .55; padding: 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; pointer-events: none; user-select: none; }
+.locked .blur { filter: blur(5px); opacity: .9; padding: 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; pointer-events: none; user-select: none; }
 .locked .blur div { height: 110px; border-radius: 10px; background: repeating-linear-gradient(0deg, #e2e8f0 0 8px, #fff 8px 16px); }
 .locked .over { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 20px; background: linear-gradient(180deg, rgba(255,255,255,.4), rgba(255,255,255,.92)); }
 .proof-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
