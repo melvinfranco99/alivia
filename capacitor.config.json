@@ -1,0 +1,6 @@
+{
+  "appId": "io.github.melvinfranco99.alivia",
+  "appName": "Alivia",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#0b1220" }
+}

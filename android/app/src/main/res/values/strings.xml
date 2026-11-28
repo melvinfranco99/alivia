@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Alivia</string>
+    <string name="title_activity_main">Alivia</string>
+    <string name="package_name">io.github.melvinfranco99.alivia</string>
+    <string name="custom_url_scheme">io.github.melvinfranco99.alivia</string>
+</resources>
